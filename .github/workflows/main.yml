@@ -4,4 +4,4 @@ jobs:
   test:
     runs-on: instabox-medium
     steps:
-      - run: echo helloo..welcome 
+      - run: echo helloo..welcomee
