@@ -2,6 +2,6 @@ name: test
 on: push
 jobs:
   test:
-    runs-on: ubuntu-latest
+    runs-on: instabox-medium
     steps:
-      - run: echo helloo0
+      - run: echo helloo..welcome 
